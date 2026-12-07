@@ -1,0 +1,14 @@
+{
+  "name": "Digital World Coaching Centre",
+  "short_name": "DW Coaching",
+  "description": "Digital World Coaching Centre Management App",
+  "start_url": "./Digital_World_Coaching_Centre_App_Login.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6fb",
+  "theme_color": "#174ea6",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
